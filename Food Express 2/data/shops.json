@@ -1,0 +1,80 @@
+[
+  {
+    "id": "spice-corner",
+    "name": {
+      "en": "Spice Corner",
+      "hi": "स्पाइस कॉर्नर",
+      "bn": "স্পাইস কর্নার"
+    },
+    "tagline": {
+      "en": "North Indian meals and rolls",
+      "hi": "नॉर्थ इंडियन खाना और रोल्स",
+      "bn": "নর্থ ইন্ডিয়ান খাবার ও রোল"
+    },
+    "category": "North Indian",
+    "phone": "919999999999",
+    "address": "Main Market, Kolkata",
+    "openingHours": "10:00 AM - 11:00 PM",
+    "upiId": "koron@fam",
+    "deliveryCharge": 20,
+    "rating": 4.7,
+    "active": true,
+    "tones": [
+      "#d94b2b",
+      "#f4b942",
+      "#243b55"
+    ]
+  },
+  {
+    "id": "bengal-bites",
+    "name": {
+      "en": "Bengal Bites",
+      "hi": "बंगाल बाइट्स",
+      "bn": "বেঙ্গল বাইটস"
+    },
+    "tagline": {
+      "en": "Bengali thali, sweets, and snacks",
+      "hi": "बंगाली थाली, मिठाई और स्नैक्स",
+      "bn": "বাঙালি থালি, মিষ্টি ও স্ন্যাকস"
+    },
+    "category": "Bengali",
+    "phone": "918888888888",
+    "address": "Lake Road, Kolkata",
+    "openingHours": "9:30 AM - 10:30 PM",
+    "upiId": "bengalbites@upi",
+    "deliveryCharge": 20,
+    "rating": 4.6,
+    "active": false,
+    "tones": [
+      "#1f8a70",
+      "#f2d06b",
+      "#8c3b1f"
+    ]
+  },
+  {
+    "id": "tandoor-house",
+    "name": {
+      "en": "Tandoor House",
+      "hi": "तंदूर हाउस",
+      "bn": "তন্দুর হাউস"
+    },
+    "tagline": {
+      "en": "Kebabs, biryani, and hot breads",
+      "hi": "कबाब, बिरयानी और गरम ब्रेड",
+      "bn": "কাবাব, বিরিয়ানি ও গরম রুটি"
+    },
+    "category": "Tandoor",
+    "phone": "917777777777",
+    "address": "City Center, Howrah",
+    "openingHours": "11:00 AM - 12:00 AM",
+    "upiId": "tandoorhouse@upi",
+    "deliveryCharge": 20,
+    "rating": 4.8,
+    "active": true,
+    "tones": [
+      "#b9361d",
+      "#f4b942",
+      "#17212b"
+    ]
+  }
+]

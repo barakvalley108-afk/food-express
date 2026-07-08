@@ -1,0 +1,68 @@
+[
+  {
+    "id": "user-super-admin",
+    "username": "Koron2013",
+    "password": "Msdhoni@7",
+    "role": "Super Admin",
+    "panel": "superadmin",
+    "scope": "all",
+    "shopId": ""
+  },
+  {
+    "id": "user-spice-restaurant",
+    "username": "spice",
+    "password": "spice@123",
+    "role": "Restaurant",
+    "panel": "restaurant",
+    "scope": "shop",
+    "shopId": "spice-corner"
+  },
+  {
+    "id": "user-tandoor-restaurant",
+    "username": "tandoor",
+    "password": "tandoor@123",
+    "role": "Restaurant",
+    "panel": "restaurant",
+    "scope": "shop",
+    "shopId": "tandoor-house"
+  },
+  {
+    "id": "user-spice-delivery",
+    "username": "spice-delivery",
+    "password": "delivery@123",
+    "role": "Delivery",
+    "panel": "delivery",
+    "scope": "delivery",
+    "shopId": "spice-corner"
+  },
+  {
+    "id": "user-mr9btl6a-d32404",
+    "username": "spicecorner",
+    "password": "Prim_1949",
+    "role": "Restaurant",
+    "panel": "restaurant",
+    "scope": "shop",
+    "shopId": "spice-corner",
+    "active": true
+  },
+  {
+    "id": "user-mrai24mh-b3fc67",
+    "username": "spicedelivery",
+    "password": "Prim_1949",
+    "role": "Delivery",
+    "panel": "delivery",
+    "scope": "delivery",
+    "shopId": "spice-corner",
+    "active": true
+  },
+  {
+    "id": "user-mrai42b4-dea5b0",
+    "username": "spice-deliverye",
+    "password": "Prim_1949",
+    "role": "Delivery",
+    "panel": "delivery",
+    "scope": "delivery",
+    "shopId": "spice-corner",
+    "active": true
+  }
+]

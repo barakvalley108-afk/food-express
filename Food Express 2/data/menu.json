@@ -1,0 +1,140 @@
+[
+  {
+    "id": "paneer-butter-masala",
+    "shopId": "spice-corner",
+    "name": {
+      "en": "Paneer Butter Masala",
+      "hi": "पनीर बटर मसाला",
+      "bn": "পনির বাটার মসলা"
+    },
+    "desc": {
+      "en": "Soft paneer in tomato-butter gravy.",
+      "hi": "Soft paneer in tomato-butter gravy.",
+      "bn": "Soft paneer in tomato-butter gravy."
+    },
+    "category": "Main Course",
+    "price": 180,
+    "veg": true,
+    "active": true,
+    "tones": [
+      "#d94b2b",
+      "#f4b942",
+      "#fff5df"
+    ]
+  },
+  {
+    "id": "chicken-roll",
+    "shopId": "spice-corner",
+    "name": {
+      "en": "Chicken Kathi Roll",
+      "hi": "चिकन काठी रोल",
+      "bn": "চিকেন কাঠি রোল"
+    },
+    "desc": {
+      "en": "Flaky paratha roll with spiced chicken.",
+      "hi": "Flaky paratha roll with spiced chicken.",
+      "bn": "Flaky paratha roll with spiced chicken."
+    },
+    "category": "Rolls",
+    "price": 120,
+    "veg": false,
+    "active": true,
+    "tones": [
+      "#c0392b",
+      "#f5c16c",
+      "#243b55"
+    ]
+  },
+  {
+    "id": "veg-hakka-noodles",
+    "shopId": "spice-corner",
+    "name": {
+      "en": "Veg Hakka Noodles",
+      "hi": "वेज हक्का नूडल्स",
+      "bn": "ভেজ হাক্কা নুডলস"
+    },
+    "desc": {
+      "en": "Street-style noodles with crunchy vegetables.",
+      "hi": "Street-style noodles with crunchy vegetables.",
+      "bn": "Street-style noodles with crunchy vegetables."
+    },
+    "category": "Chinese",
+    "price": 150,
+    "veg": true,
+    "active": true,
+    "tones": [
+      "#cc4b24",
+      "#f2b84b",
+      "#2f8f5b"
+    ]
+  },
+  {
+    "id": "chicken-biryani",
+    "shopId": "tandoor-house",
+    "name": {
+      "en": "Chicken Biryani",
+      "hi": "चिकन बिरयानी",
+      "bn": "চিকেন বিরিয়ানি"
+    },
+    "desc": {
+      "en": "Aromatic rice, tender chicken, spices, and raita.",
+      "hi": "Aromatic rice, tender chicken, spices, and raita.",
+      "bn": "Aromatic rice, tender chicken, spices, and raita."
+    },
+    "category": "Biryani",
+    "price": 220,
+    "veg": false,
+    "active": true,
+    "tones": [
+      "#b26a1f",
+      "#f2d06b",
+      "#314d2e"
+    ]
+  },
+  {
+    "id": "tandoori-roti",
+    "shopId": "tandoor-house",
+    "name": {
+      "en": "Tandoori Roti",
+      "hi": "तंदूरी रोटी",
+      "bn": "তন্দুরি রুটি"
+    },
+    "desc": {
+      "en": "Hot tandoor bread with butter option.",
+      "hi": "Hot tandoor bread with butter option.",
+      "bn": "Hot tandoor bread with butter option."
+    },
+    "category": "Breads",
+    "price": 25,
+    "veg": true,
+    "active": true,
+    "tones": [
+      "#d98c2b",
+      "#f7df9b",
+      "#17212b"
+    ]
+  },
+  {
+    "id": "seekh-kebab",
+    "shopId": "tandoor-house",
+    "name": {
+      "en": "Seekh Kebab",
+      "hi": "सीख कबाब",
+      "bn": "সিক কাবাব"
+    },
+    "desc": {
+      "en": "Juicy minced kebab cooked over flame.",
+      "hi": "Juicy minced kebab cooked over flame.",
+      "bn": "Juicy minced kebab cooked over flame."
+    },
+    "category": "Kebab",
+    "price": 190,
+    "veg": false,
+    "active": true,
+    "tones": [
+      "#9e2a2b",
+      "#f4b942",
+      "#243b55"
+    ]
+  }
+]
